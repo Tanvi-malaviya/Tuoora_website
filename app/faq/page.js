@@ -284,7 +284,7 @@ export default function FAQ() {
                            <p className="text-xs text-white/50 leading-relaxed font-light mb-4">
                               Need instant answers or help setting up your institute database?
                            </p>
-                           <a href="https://wa.me/919104081291" target="_blank" className="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-primary hover:text-orange-400 transition-colors group">
+                           <a href="https://wa.me/919313148565" target="_blank" className="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-primary hover:text-orange-400 transition-colors group">
                               Ask on WhatsApp <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                            </a>
                         </div>
@@ -393,7 +393,7 @@ export default function FAQ() {
 
                      {/* Right Actions */}
                      <div className="lg:col-span-5 flex flex-col gap-3">
-                        <a href="https://wa.me/919104081291" target="_blank" className="group/btn relative w-full overflow-hidden px-8 py-5 bg-primary text-white rounded-2xl transition-all duration-300 hover:scale-[1.02] active:scale-95 text-center">
+                        <a href="https://wa.me/919313148565" target="_blank" className="group/btn relative w-full overflow-hidden px-8 py-5 bg-primary text-white rounded-2xl transition-all duration-300 hover:scale-[1.02] active:scale-95 text-center">
                            <div className="absolute inset-0 bg-white/10 translate-x-[-100%] group-hover/btn:translate-x-[100%] transition-transform duration-500"></div>
                            <div className="flex items-center justify-center gap-3">
                               <MessageSquare className="w-4.5 h-4.5" />
@@ -402,7 +402,7 @@ export default function FAQ() {
                         </a>
                         
                         <div className="grid grid-cols-2 gap-3">
-                           <a href="tel:+919104081291" className="flex flex-col items-center gap-2 px-4 py-4 bg-white/5 border border-white/10 text-white rounded-2xl hover:bg-white/10 transition-all group/call">
+                           <a href="tel:+919313148565" className="flex flex-col items-center gap-2 px-4 py-4 bg-white/5 border border-white/10 text-white rounded-2xl hover:bg-white/10 transition-all group/call">
                               <Phone className="w-4 h-4 text-primary group-hover/call:scale-110 transition-transform" />
                               <span className="text-[9px] font-black uppercase tracking-widest text-white/60 group-hover/call:text-white transition-colors">Call Now</span>
                            </a>
