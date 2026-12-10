@@ -102,9 +102,9 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
-                    <a href="tel:+919104081291" className="group block">
+                    <a href="tel:+919313148565" className="group block">
                       <div className="text-[10px] font-black text-navy/30 uppercase tracking-widest mb-1">Direct Call</div>
-                      <div className="text-sm font-bold text-navy/90 group-hover:text-primary transition-colors">+91 91040 81291</div>
+                      <div className="text-sm font-bold text-navy/90 group-hover:text-primary transition-colors">+91 9313148565</div>
                     </a>
                   </li>
                 </ul>

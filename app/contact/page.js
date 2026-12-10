@@ -108,11 +108,11 @@ const contactItems = [
   {
     icon: Phone,
     label: 'Call Directly',
-    value: '+91 91040 81291',
+    value: '+91 9313148565',
     sub: 'Mon–Sat, 9am – 7pm IST',
     color: 'from-orange-500 to-primary',
     bg: 'bg-orange-50 border-orange-100',
-    href: 'tel:+919104081291',
+    href: 'tel:+919313148565',
   },
   {
     icon: Mail,
@@ -264,7 +264,7 @@ export default function Contact() {
 
             {/* WhatsApp Quick Action */}
             <motion.a
-              href="https://wa.me/919104081291"
+              href="https://wa.me/919313148565"
               target="_blank"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
